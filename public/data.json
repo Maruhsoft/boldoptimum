@@ -1,0 +1,185 @@
+{
+  "companyName": "Bold Optimum Technology Ltd",
+  "contactInfo": {
+    "email": "contact@boldoptimumtechnology.com",
+    "phone": "+234 813 788 1985",
+    "address": "Lagos, Nigeria",
+    "formspreeEndpoint": "https://formspree.io/f/your_form_id"
+  },
+  "navLinks": [
+    { "name": "Home", "href": "#/" },
+    { "name": "Services", "href": "#/services" },
+    { "name": "About", "href": "#/about" },
+    { "name": "Portfolio", "href": "#/portfolio" },
+    { "name": "Contact", "href": "#/contact" }
+  ],
+  "heroSection": {
+    "title": "Engineering <span class=\"text-amber-600\">Premium</span> Digital Experiences",
+    "subtitle": "At Bold Optimum Technology, we build elegant, high-performance web applications that drive growth and deliver exceptional user experiences.",
+    "ctaText": "Start Your Project"
+  },
+  "servicesSection": {
+    "preTitle": "Our Services",
+    "title": "What We Offer",
+    "subtitle": "We specialize in providing top-tier solutions across the entire technology spectrum.",
+    "services": [
+      {
+        "icon": "code",
+        "title": "Software Development Services",
+        "subServices": [
+          "Custom Software Development",
+          "Mobile & Web App Development",
+          "API Development & Integration",
+          "UI/UX Design & Prototyping",
+          "Software Re-engineering"
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "Cloud & DevOps Services",
+        "subServices": [
+          "Cloud Migration & Deployment",
+          "DevOps & CI/CD Automation",
+          "Infrastructure as Code (IaC)",
+          "Containerisation & Orchestration",
+          "Cloud Security & Compliance"
+        ]
+      },
+      {
+        "icon": "ai",
+        "title": "Artificial Intelligence & Data Services",
+        "subServices": [
+          "Machine Learning Model Development",
+          "Data Engineering & Pipelines",
+          "Business Intelligence (BI)",
+          "AI Automation & Chatbots",
+          "Generative AI Solutions"
+        ]
+      },
+      {
+        "icon": "security",
+        "title": "Cybersecurity & Compliance",
+        "subServices": [
+          "Vulnerability Assessment & Pen Testing",
+          "Network Security & Zero Trust",
+          "Identity & Access Management (IAM)",
+          "Incident Response & Forensics",
+          "Compliance Audits (ISO, SOC 2, GDPR)"
+        ]
+      },
+      {
+        "icon": "consulting",
+        "title": "Consulting & Digital Transformation",
+        "subServices": [
+          "IT Strategy & Enterprise Architecture",
+          "Digital Transformation Roadmapping",
+          "Agile & Lean Consulting",
+          "Technology Stack Evaluation",
+          "Change Management & Training"
+        ]
+      },
+      {
+        "icon": "qa",
+        "title": "Quality Assurance & Testing",
+        "subServices": [
+          "Manual & Automated Testing",
+          "Performance & Load Testing",
+          "Security & Regression Testing",
+          "Mobile & Cross-Browser Testing",
+          "CI/CD Integration"
+        ]
+      },
+      {
+        "icon": "enterprise",
+        "title": "Enterprise Solutions",
+        "subServices": [
+          "ERP & CRM Implementation",
+          "E-commerce Platform Development",
+          "Document & Workflow Automation",
+          "Headless Commerce Solutions",
+          "System Integrations"
+        ]
+      },
+      {
+        "icon": "product",
+        "title": "Product & Platform Engineering",
+        "subServices": [
+          "MVP Development for Startups",
+          "Full Product Lifecycle Management",
+          "API-first & Microservices Design",
+          "SaaS Platform Development",
+          "Scalable Architecture"
+        ]
+      },
+      {
+        "icon": "emerging_tech",
+        "title": "Emerging Technologies",
+        "subServices": [
+          "Blockchain & dApp Development",
+          "Internet of Things (IoT) Solutions",
+          "Augmented & Virtual Reality (XR)",
+          "Quantum Computing Research",
+          "Decentralised Systems"
+        ]
+      },
+      {
+        "icon": "support",
+        "title": "Managed IT & Support Services",
+        "subServices": [
+          "24/7 IT Support & Monitoring",
+          "System Administration & Patching",
+          "Backup & Disaster Recovery",
+          "Helpdesk & Remote Assistance",
+          "Business Continuity Planning"
+        ]
+      }
+    ]
+  },
+  "aboutSection": {
+    "preTitle": "About Us",
+    "title": "Pioneering Technology with Purpose",
+    "paragraph1": "Bold Optimum Technology Ltd was founded on the principle of delivering exceptional digital products without unnecessary complexity. We believe in the power of robust, well-architected code to solve real-world problems.",
+    "paragraph2": "Our team is comprised of dedicated professionals who are passionate about technology and committed to client success. We focus on building long-term partnerships, providing transparent communication and reliable support throughout the development lifecycle.",
+    "paragraph3": "We leverage the proven stability of core technologies to build systems that are not only powerful today but are also ready for the challenges of tomorrow.",
+    "imageUrl": "/images/about.jpg"
+  },
+  "portfolioSection": {
+    "preTitle": "Our Work",
+    "title": "Success Stories",
+    "subtitle": "Check out some of the solutions we've delivered to our valued clients.",
+    "projects": [
+      {
+        "imageUrl": "/images/portfolio/project-1.jpg",
+        "category": "E-commerce",
+        "title": "Enterprise Retail Platform",
+        "description": "A fully custom e-commerce solution with advanced inventory management and a secure payment gateway, built on a robust and scalable architecture."
+      },
+      {
+        "imageUrl": "/images/portfolio/project-2.jpg",
+        "category": "SaaS",
+        "title": "Project Management Tool",
+        "description": "A collaborative software-as-a-service platform for teams to manage tasks, track progress, and communicate effectively. Features real-time updates and customizable workflows."
+      },
+      {
+        "imageUrl": "/images/portfolio/project-3.jpg",
+        "category": "FinTech",
+        "title": "Client Data Portal",
+        "description": "A secure web portal for a financial firm, allowing clients to access their data and reports through a role-based access system with two-factor authentication."
+      },
+      {
+        "imageUrl": "/images/portfolio/project-4.jpg",
+        "category": "Healthcare",
+        "title": "Patient Booking System",
+        "description": "An efficient and secure appointment scheduling system for a network of clinics, handling thousands of bookings daily while ensuring HIPAA compliance."
+      }
+    ]
+  },
+  "contactSection": {
+    "preTitle": "Contact Us",
+    "title": "Let's Build Something Great Together",
+    "subtitle": "Have a project in mind or just want to say hello? We'd love to hear from you."
+  },
+  "footer": {
+    "tagline": "Crafting the future of the web with premium, robust technology."
+  }
+}

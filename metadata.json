@@ -1,0 +1,5 @@
+{
+  "name": "Bold Optimum Technology Ltd Website",
+  "description": "A beautiful, modern, and professional static website for a tech startup, Bold Optimum Technology Ltd. It showcases the company's services, portfolio, and contact information. The frontend is built with React and Tailwind CSS, featuring a sleek, dark-themed design. Note: The requested PHP/MySQL admin panel is not implemented as this is a frontend-only application; the content is hardcoded but structured for easy integration with a backend API.",
+  "requestFramePermissions": []
+}

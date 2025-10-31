@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bold Optimum Technology | Premium Digital Solutions</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="A beautiful, modern, and professional static website for a tech startup, Bold Optimum Technology Ltd. We build elegant, high-performance web applications that drive growth and deliver exceptional user experiences." />
+    <meta name="keywords" content="web development, software development, mobile apps, cloud solutions, devops, AI, cybersecurity, tech startup, Bold Optimum Technology" />
+    <meta name="author" content="Bold Optimum Technology Ltd" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://boldoptimum.com/" />
+    <meta property="og:title" content="Bold Optimum Technology | Premium Digital Solutions" />
+    <meta property="og:description" content="We build elegant, high-performance web applications that drive growth and deliver exceptional user experiences." />
+    <meta property="og:image" content="https://picsum.photos/seed/dashboard-ui/1200/630" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://boldoptimum.com/" />
+    <meta property="twitter:title" content="Bold Optimum Technology | Premium Digital Solutions" />
+    <meta property="twitter:description" content="We build elegant, high-performance web applications that drive growth and deliver exceptional user experiences." />
+    <meta property="twitter:image" content="https://picsum.photos/seed/dashboard-ui/1200/630" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        scroll-behavior: smooth;
+        background-color: #f8fafc; /* Light gray background */
+        color: #1e293b; /* Darker text */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      /* Custom scrollbar for a more refined look */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #e2e8f0;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      // Set favicon dynamically with new gold color
+      const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23D4AF37" d="M35 15h30v10H35zM35 75h30v10H35zM25 25h10v50H25zM65 25h10v50H65zM45 35h10v30H45z"></path></svg>`;
+      const faviconDataUrl = `data:image/svg+xml;base64,${btoa(faviconSvg)}`;
+      document.querySelector('link[rel="icon"]').href = faviconDataUrl;
+    </script>
+  </body>
+</html>
